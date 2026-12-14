@@ -78,6 +78,8 @@ export interface TaxonomyEntry<Id extends string = string> {
 }
 
 export interface Track extends TaxonomyEntry<TrackId> {
+  /** Compact name for chips, e.g. "Pre-Health". */
+  short_label: string;
   /** Career Match adds +1 for "professional" clubs only when this is true. */
   career_oriented: boolean;
 }
@@ -92,9 +94,14 @@ export interface RecruitingStyle extends TaxonomyEntry<Recruiting> {
   short_label: string;
 }
 
+export interface ClubType extends TaxonomyEntry<ClubTypeId> {
+  /** Compact name for filter chips, e.g. "Academic". */
+  short_label: string;
+}
+
 export interface Taxonomy {
   career_tracks: Track[];
-  club_types: TaxonomyEntry<ClubTypeId>[];
+  club_types: ClubType[];
   commitment_levels: CommitmentLevel[];
   recruiting_styles: RecruitingStyle[];
 }

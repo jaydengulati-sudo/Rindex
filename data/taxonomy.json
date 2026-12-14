@@ -3,119 +3,580 @@
     {
       "id": "finance",
       "label": "Finance, Investing & Economics",
+      "short_label": "Finance",
       "description": "Banking, investing, trading and economics.",
       "career_oriented": true,
-      "synonyms": ["finance", "financial", "ib", "banking", "banker", "investment banking", "investing", "investment", "investor", "stocks", "trading", "trader", "quant", "quantitative finance", "markets", "pe", "private equity", "hedge fund", "asset management", "wall street", "economics", "econ", "economist", "accounting"]
+      "synonyms": [
+        "finance",
+        "financial",
+        "ib",
+        "banking",
+        "banker",
+        "investment banking",
+        "investing",
+        "investment",
+        "investor",
+        "stocks",
+        "trading",
+        "trader",
+        "quant",
+        "quantitative finance",
+        "markets",
+        "pe",
+        "private equity",
+        "hedge fund",
+        "asset management",
+        "wall street",
+        "economics",
+        "econ",
+        "economist",
+        "accounting"
+      ]
     },
     {
       "id": "consulting",
       "label": "Consulting & Strategy",
+      "short_label": "Consulting",
       "description": "Management consulting, strategy and case work.",
       "career_oriented": true,
-      "synonyms": ["consulting", "consultant", "strategy", "strategist", "mbb", "case interview", "cases", "management consulting", "business strategy"]
+      "synonyms": [
+        "consulting",
+        "consultant",
+        "strategy",
+        "strategist",
+        "mbb",
+        "case interview",
+        "cases",
+        "management consulting",
+        "business strategy"
+      ]
     },
     {
       "id": "entrepreneurship",
       "label": "Entrepreneurship & Venture",
+      "short_label": "Entrepreneurship",
       "description": "Starting companies, venture capital and building products.",
       "career_oriented": true,
-      "synonyms": ["entrepreneurship", "entrepreneur", "vc", "venture", "venture capital", "startup", "startups", "start up", "founder", "founding", "small business", "business", "product management", "pm"]
+      "synonyms": [
+        "entrepreneurship",
+        "entrepreneur",
+        "vc",
+        "venture",
+        "venture capital",
+        "startup",
+        "startups",
+        "start up",
+        "founder",
+        "founding",
+        "small business",
+        "business",
+        "product management",
+        "pm"
+      ]
     },
     {
       "id": "tech",
       "label": "Technology, CS & Data",
+      "short_label": "Tech & Data",
       "description": "Software, computer science, data and AI.",
       "career_oriented": true,
-      "synonyms": ["tech", "technology", "cs", "computer science", "coding", "code", "software", "software engineer", "software engineering", "programming", "programmer", "developer", "swe", "data", "data science", "data scientist", "ai", "artificial intelligence", "ml", "machine learning", "engineer", "hackathon", "web development", "cybersecurity"]
+      "synonyms": [
+        "tech",
+        "technology",
+        "cs",
+        "computer science",
+        "coding",
+        "code",
+        "software",
+        "software engineer",
+        "software engineering",
+        "programming",
+        "programmer",
+        "developer",
+        "swe",
+        "data",
+        "data science",
+        "data scientist",
+        "ai",
+        "artificial intelligence",
+        "ml",
+        "machine learning",
+        "engineer",
+        "hackathon",
+        "web development",
+        "cybersecurity"
+      ]
     },
     {
       "id": "prehealth",
       "label": "Medicine & Pre-Health",
+      "short_label": "Pre-Health",
       "description": "Medicine, nursing, public health and clinical work.",
       "career_oriented": true,
-      "synonyms": ["prehealth", "pre health", "premed", "pre med", "medicine", "medical", "med school", "doctor", "physician", "mcat", "health", "healthcare", "clinical", "hospital", "nursing", "nurse", "dentist", "dental", "public health", "global health", "surgeon", "emt"]
+      "synonyms": [
+        "prehealth",
+        "pre health",
+        "premed",
+        "pre med",
+        "medicine",
+        "medical",
+        "med school",
+        "doctor",
+        "physician",
+        "mcat",
+        "health",
+        "healthcare",
+        "clinical",
+        "hospital",
+        "nursing",
+        "nurse",
+        "dentist",
+        "dental",
+        "public health",
+        "global health",
+        "surgeon",
+        "emt"
+      ]
     },
     {
       "id": "life-sciences",
       "label": "Life Sciences & Research",
+      "short_label": "Life Sciences",
       "description": "Biology, neuroscience, biotech and lab research.",
       "career_oriented": true,
-      "synonyms": ["life sciences", "research", "researcher", "lab", "laboratory", "biology", "bio", "neuroscience", "neuro", "biotech", "biotechnology", "genetics", "chemistry", "biochemistry", "phd", "scientist", "science"]
+      "synonyms": [
+        "life sciences",
+        "research",
+        "researcher",
+        "lab",
+        "laboratory",
+        "biology",
+        "bio",
+        "neuroscience",
+        "neuro",
+        "biotech",
+        "biotechnology",
+        "genetics",
+        "chemistry",
+        "biochemistry",
+        "phd",
+        "scientist",
+        "science"
+      ]
     },
     {
       "id": "physical-sciences",
       "label": "Physical Sciences, Math & Engineering",
+      "short_label": "Physical Sciences",
       "description": "Physics, math, astronomy, chemistry and engineering.",
       "career_oriented": true,
-      "synonyms": ["physical sciences", "physics", "physicist", "math", "mathematics", "mathematician", "statistics", "stats", "astronomy", "astrophysics", "engineering", "molecular engineering", "rocketry", "robotics", "aerospace"]
+      "synonyms": [
+        "physical sciences",
+        "physics",
+        "physicist",
+        "math",
+        "mathematics",
+        "mathematician",
+        "statistics",
+        "stats",
+        "astronomy",
+        "astrophysics",
+        "engineering",
+        "molecular engineering",
+        "rocketry",
+        "robotics",
+        "aerospace"
+      ]
     },
     {
       "id": "law",
       "label": "Law & Pre-Law",
+      "short_label": "Law",
       "description": "Law school, legal careers and advocacy in court.",
       "career_oriented": true,
-      "synonyms": ["law", "prelaw", "pre law", "law school", "lawyer", "attorney", "legal", "lsat", "litigation", "court", "judge", "mock trial", "jd"]
+      "synonyms": [
+        "law",
+        "prelaw",
+        "pre law",
+        "law school",
+        "lawyer",
+        "attorney",
+        "legal",
+        "lsat",
+        "litigation",
+        "court",
+        "judge",
+        "mock trial",
+        "jd"
+      ]
     },
     {
       "id": "policy",
       "label": "Policy, Government & International Affairs",
+      "short_label": "Policy",
       "description": "Public policy, government, diplomacy and international relations.",
       "career_oriented": true,
-      "synonyms": ["policy", "government", "politics", "political", "public policy", "public service", "international relations", "international affairs", "ir", "diplomacy", "diplomat", "foreign service", "think tank", "campaign", "nonprofit", "advocacy", "model un"]
+      "synonyms": [
+        "policy",
+        "government",
+        "politics",
+        "political",
+        "public policy",
+        "public service",
+        "international relations",
+        "international affairs",
+        "ir",
+        "diplomacy",
+        "diplomat",
+        "foreign service",
+        "think tank",
+        "campaign",
+        "nonprofit",
+        "advocacy",
+        "model un"
+      ]
     },
     {
       "id": "media",
       "label": "Journalism, Media & Publishing",
+      "short_label": "Media",
       "description": "Writing, reporting, editing, broadcasting and publishing.",
       "career_oriented": true,
-      "synonyms": ["media", "journalism", "journalist", "reporter", "reporting", "writing", "writer", "editor", "editing", "publishing", "newspaper", "magazine", "radio", "podcast", "film", "broadcast", "marketing", "communications"]
+      "synonyms": [
+        "media",
+        "journalism",
+        "journalist",
+        "reporter",
+        "reporting",
+        "writing",
+        "writer",
+        "editor",
+        "editing",
+        "publishing",
+        "newspaper",
+        "magazine",
+        "radio",
+        "podcast",
+        "film",
+        "broadcast",
+        "marketing",
+        "communications"
+      ]
     },
     {
       "id": "arts",
       "label": "Arts, Music & Performance",
+      "short_label": "Arts",
       "description": "Music, theater, dance, visual arts and creative work.",
       "career_oriented": true,
-      "synonyms": ["arts", "art", "artist", "music", "musician", "singing", "a cappella", "choir", "orchestra", "band", "theater", "theatre", "acting", "actor", "dance", "dancer", "improv", "comedy", "painting", "design", "creative"]
+      "synonyms": [
+        "arts",
+        "art",
+        "artist",
+        "music",
+        "musician",
+        "singing",
+        "a cappella",
+        "choir",
+        "orchestra",
+        "band",
+        "theater",
+        "theatre",
+        "acting",
+        "actor",
+        "dance",
+        "dancer",
+        "improv",
+        "comedy",
+        "painting",
+        "design",
+        "creative"
+      ]
     },
     {
       "id": "education",
       "label": "Education & Service",
+      "short_label": "Education & Service",
       "description": "Teaching, tutoring, mentoring and community service.",
       "career_oriented": true,
-      "synonyms": ["education", "teaching", "teacher", "tutoring", "tutor", "mentoring", "mentor", "service", "volunteer", "volunteering", "community service", "community", "social work", "teach for america"]
+      "synonyms": [
+        "education",
+        "teaching",
+        "teacher",
+        "tutoring",
+        "tutor",
+        "mentoring",
+        "mentor",
+        "service",
+        "volunteer",
+        "volunteering",
+        "community service",
+        "community",
+        "social work",
+        "teach for america"
+      ]
     },
     {
       "id": "general",
       "label": "No specific career focus",
+      "short_label": "General",
       "description": "Clubs for fun, friendship and community, open to everyone.",
       "career_oriented": false,
-      "synonyms": ["general", "fun", "social", "friends", "hobby", "hobbies", "games", "sports", "culture", "undecided", "not sure", "dont know", "no idea", "explore", "exploring"]
+      "synonyms": [
+        "general",
+        "fun",
+        "social",
+        "friends",
+        "hobby",
+        "hobbies",
+        "games",
+        "sports",
+        "culture",
+        "undecided",
+        "not sure",
+        "dont know",
+        "no idea",
+        "explore",
+        "exploring"
+      ]
     }
   ],
   "club_types": [
-    { "id": "professional", "label": "Pre-professional / Career", "description": "Career preparation, recruiting and industry networking.", "synonyms": ["professional", "pre professional", "career", "recruiting", "networking"] },
-    { "id": "academic", "label": "Academic Interest", "description": "Clubs built around a field of study.", "synonyms": ["academic", "study", "intellectual", "reading group"] },
-    { "id": "cultural", "label": "Cultural & Identity", "description": "Cultural, heritage and identity communities.", "synonyms": ["cultural", "culture", "identity", "heritage", "international students"] },
-    { "id": "service", "label": "Community Service", "description": "Volunteering and service to the community.", "synonyms": ["service", "volunteer", "volunteering", "community service"] },
-    { "id": "performance", "label": "Performing Arts", "description": "Music, theater, dance and comedy groups that perform.", "synonyms": ["performance", "performing arts", "perform", "show", "concert"] },
-    { "id": "media", "label": "Publications & Media", "description": "Newspapers, journals, magazines, radio and film.", "synonyms": ["publication", "journal", "magazine", "newspaper", "radio"] },
-    { "id": "political", "label": "Political & Advocacy", "description": "Political, advocacy and debate groups.", "synonyms": ["political", "advocacy", "activism", "debate"] },
-    { "id": "religious", "label": "Religious & Spiritual", "description": "Faith, religious and spiritual communities.", "synonyms": ["religious", "religion", "faith", "spiritual", "ministry"] },
-    { "id": "social", "label": "Social & Hobby", "description": "Hobbies, games and social life.", "synonyms": ["social", "hobby", "hobbies", "games", "fun"] },
-    { "id": "sports", "label": "Club Sports & Recreation", "description": "Club sports, fitness and outdoor recreation.", "synonyms": ["sports", "sport", "athletics", "fitness", "recreation", "outdoors", "running"] },
-    { "id": "governance", "label": "Student Government & Councils", "description": "Student government, councils and class boards.", "synonyms": ["government", "student government", "council", "senate"] }
+    {
+      "id": "professional",
+      "label": "Pre-professional / Career",
+      "short_label": "Pre-professional",
+      "description": "Career preparation, recruiting and industry networking.",
+      "synonyms": [
+        "professional",
+        "pre professional",
+        "career",
+        "recruiting",
+        "networking"
+      ]
+    },
+    {
+      "id": "academic",
+      "label": "Academic Interest",
+      "short_label": "Academic",
+      "description": "Clubs built around a field of study.",
+      "synonyms": [
+        "academic",
+        "study",
+        "intellectual",
+        "reading group"
+      ]
+    },
+    {
+      "id": "cultural",
+      "label": "Cultural & Identity",
+      "short_label": "Cultural & Identity",
+      "description": "Cultural, heritage and identity communities.",
+      "synonyms": [
+        "cultural",
+        "culture",
+        "identity",
+        "heritage",
+        "international students"
+      ]
+    },
+    {
+      "id": "service",
+      "label": "Community Service",
+      "short_label": "Service",
+      "description": "Volunteering and service to the community.",
+      "synonyms": [
+        "service",
+        "volunteer",
+        "volunteering",
+        "community service"
+      ]
+    },
+    {
+      "id": "performance",
+      "label": "Performing Arts",
+      "short_label": "Performing Arts",
+      "description": "Music, theater, dance and comedy groups that perform.",
+      "synonyms": [
+        "performance",
+        "performing arts",
+        "perform",
+        "show",
+        "concert"
+      ]
+    },
+    {
+      "id": "media",
+      "label": "Publications & Media",
+      "short_label": "Publications & Media",
+      "description": "Newspapers, journals, magazines, radio and film.",
+      "synonyms": [
+        "publication",
+        "journal",
+        "magazine",
+        "newspaper",
+        "radio"
+      ]
+    },
+    {
+      "id": "political",
+      "label": "Political & Advocacy",
+      "short_label": "Political & Advocacy",
+      "description": "Political, advocacy and debate groups.",
+      "synonyms": [
+        "political",
+        "advocacy",
+        "activism",
+        "debate"
+      ]
+    },
+    {
+      "id": "religious",
+      "label": "Religious & Spiritual",
+      "short_label": "Religious & Spiritual",
+      "description": "Faith, religious and spiritual communities.",
+      "synonyms": [
+        "religious",
+        "religion",
+        "faith",
+        "spiritual",
+        "ministry"
+      ]
+    },
+    {
+      "id": "social",
+      "label": "Social & Hobby",
+      "short_label": "Social & Hobby",
+      "description": "Hobbies, games and social life.",
+      "synonyms": [
+        "social",
+        "hobby",
+        "hobbies",
+        "games",
+        "fun"
+      ]
+    },
+    {
+      "id": "sports",
+      "label": "Club Sports & Recreation",
+      "short_label": "Sports & Recreation",
+      "description": "Club sports, fitness and outdoor recreation.",
+      "synonyms": [
+        "sports",
+        "sport",
+        "athletics",
+        "fitness",
+        "recreation",
+        "outdoors",
+        "running"
+      ]
+    },
+    {
+      "id": "governance",
+      "label": "Student Government & Councils",
+      "short_label": "Student Government",
+      "description": "Student government, councils and class boards.",
+      "synonyms": [
+        "government",
+        "student government",
+        "council",
+        "senate"
+      ]
+    }
   ],
   "commitment_levels": [
-    { "id": "low", "label": "Low", "order": 1, "description": "Drop in when you can. About 1 to 2 hrs/week or less.", "synonyms": ["low", "casual", "drop in", "light"] },
-    { "id": "medium", "label": "Medium", "order": 2, "description": "Regular weekly involvement. About 2 to 5 hrs/week.", "synonyms": ["medium", "moderate", "weekly"] },
-    { "id": "high", "label": "High", "order": 3, "description": "Major time investment. 5+ hrs/week, often with deliverables, competitions or performances.", "synonyms": ["high", "intense", "serious", "competitive"] },
-    { "id": "unrated", "label": "Not yet rated", "order": 4, "description": "Not yet surveyed.", "synonyms": [] }
+    {
+      "id": "low",
+      "label": "Low",
+      "order": 1,
+      "description": "Drop in when you can. About 1 to 2 hrs/week or less.",
+      "synonyms": [
+        "low",
+        "casual",
+        "drop in",
+        "light"
+      ]
+    },
+    {
+      "id": "medium",
+      "label": "Medium",
+      "order": 2,
+      "description": "Regular weekly involvement. About 2 to 5 hrs/week.",
+      "synonyms": [
+        "medium",
+        "moderate",
+        "weekly"
+      ]
+    },
+    {
+      "id": "high",
+      "label": "High",
+      "order": 3,
+      "description": "Major time investment. 5+ hrs/week, often with deliverables, competitions or performances.",
+      "synonyms": [
+        "high",
+        "intense",
+        "serious",
+        "competitive"
+      ]
+    },
+    {
+      "id": "unrated",
+      "label": "Not yet rated",
+      "order": 4,
+      "description": "Not yet surveyed.",
+      "synonyms": []
+    }
   ],
   "recruiting_styles": [
-    { "id": "open", "label": "Open to join", "short_label": "Open", "description": "Anyone can join. Just show up or sign up.", "synonyms": ["open", "no application", "anyone"] },
-    { "id": "application", "label": "Application required", "short_label": "Applies", "description": "Members are selected through an application and often an interview.", "synonyms": ["application", "apply", "selective", "interview"] },
-    { "id": "audition", "label": "Audition required", "short_label": "Audition", "description": "Members are selected through an audition.", "synonyms": ["audition"] },
-    { "id": "tryout", "label": "Tryout required", "short_label": "Tryout", "description": "Members are selected through a tryout.", "synonyms": ["tryout", "try out"] },
-    { "id": "unknown", "label": "Recruiting not yet confirmed", "short_label": "", "description": "Not yet surveyed.", "synonyms": [] }
+    {
+      "id": "open",
+      "label": "Open to join",
+      "short_label": "Open",
+      "description": "Anyone can join. Just show up or sign up.",
+      "synonyms": [
+        "open",
+        "no application",
+        "anyone"
+      ]
+    },
+    {
+      "id": "application",
+      "label": "Application required",
+      "short_label": "Applies",
+      "description": "Members are selected through an application and often an interview.",
+      "synonyms": [
+        "application",
+        "apply",
+        "selective",
+        "interview"
+      ]
+    },
+    {
+      "id": "audition",
+      "label": "Audition required",
+      "short_label": "Audition",
+      "description": "Members are selected through an audition.",
+      "synonyms": [
+        "audition"
+      ]
+    },
+    {
+      "id": "tryout",
+      "label": "Tryout required",
+      "short_label": "Tryout",
+      "description": "Members are selected through a tryout.",
+      "synonyms": [
+        "tryout",
+        "try out"
+      ]
+    },
+    {
+      "id": "unknown",
+      "label": "Recruiting not yet confirmed",
+      "short_label": "",
+      "description": "Not yet surveyed.",
+      "synonyms": []
+    }
   ]
 }
