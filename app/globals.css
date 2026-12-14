@@ -1,0 +1,92 @@
+@import "tailwindcss";
+
+/*
+  Rindex design tokens (spec Section 3).
+  Tailwind v4 reads these from @theme, so classes like bg-maroon,
+  text-ink-2, border-line and bg-tint work everywhere.
+*/
+@theme {
+  --color-paper: #ffffff;
+  --color-subtle: #faf7f7;
+  --color-maroon: #800000;
+  --color-maroon-dark: #5e0000;
+  --color-tint: #f4e8e8;
+  --color-ink: #1a1a1a;
+  --color-ink-2: #5c5c5c;
+  --color-line: #e7e2e2;
+
+  --color-commit-low: #6b8e6b;
+  --color-commit-medium: #c9a227;
+  --color-commit-high: #800000;
+
+  --font-heading: var(--rx-heading);
+  --font-body: var(--rx-body);
+}
+
+/*
+  Font options (spec Section 3). The <html> element carries
+  data-font="a" | "b" | "c" | "d". Option B is the default.
+*/
+:root,
+[data-font="b"] {
+  --rx-heading: var(--font-eb-garamond), "Times New Roman", Times, serif;
+  --rx-body: var(--font-source-serif), "Times New Roman", Times, serif;
+}
+[data-font="a"] {
+  --rx-heading: var(--font-eb-garamond), "Times New Roman", Times, serif;
+  --rx-body: var(--font-eb-garamond), "Times New Roman", Times, serif;
+}
+[data-font="c"] {
+  --rx-heading: var(--font-cormorant), "Times New Roman", Times, serif;
+  --rx-body: var(--font-eb-garamond), "Times New Roman", Times, serif;
+}
+[data-font="d"] {
+  --rx-heading: "Times New Roman", Times, serif;
+  --rx-body: "Times New Roman", Times, serif;
+}
+
+@layer base {
+  html {
+    font-size: 17px;
+  }
+  @media (min-width: 768px) {
+    html {
+      font-size: 18px;
+    }
+  }
+
+  body {
+    background: var(--color-paper);
+    color: var(--color-ink);
+    font-family: var(--font-body);
+    line-height: 1.6;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-heading);
+    line-height: 1.15;
+    font-weight: 500;
+  }
+
+  a {
+    color: var(--color-maroon);
+  }
+  a:hover {
+    color: var(--color-maroon-dark);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-maroon);
+    outline-offset: 2px;
+  }
+
+  /* Letter-spaced small label used for chips and metadata. */
+  .label-caps {
+    font-size: 0.76rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+}
