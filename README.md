@@ -26,7 +26,23 @@ on the live site.
 ```bash
 npm run build    # builds the production version (Vercel runs this too)
 npm run lint     # checks the code for common mistakes
+npm run test:search  # checks that searches like "premed" and "consultng" work
 ```
+
+## How search works
+
+Search runs in the browser, so it is instant and needs no server.
+
+1. The query is cleaned up: lowercase, hyphens and punctuation removed
+   ("Pre-Med" becomes "pre med").
+2. It is matched against each career track's **synonyms** in
+   `data/taxonomy.json`. "premed", "mcat" and "doctor" all point to
+   Medicine & Pre-Health. Clubs in a matched track get a boost.
+3. Fuse.js does a typo-tolerant search over club names, keywords, track
+   names, summaries and club types, so "consultng" still finds consulting.
+
+To teach search a new word, add it to the right track's `synonyms` list in
+`data/taxonomy.json`, then run `npm run test:search`.
 
 ## Where things live
 

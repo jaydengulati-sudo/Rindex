@@ -9,9 +9,11 @@
     "lint": "eslint",
     "data": "node scripts/csv-to-json.ts",
     "data:check": "node scripts/csv-to-json.ts --check",
-    "auto-tag": "node scripts/auto-tag.ts"
+    "auto-tag": "node scripts/auto-tag.ts",
+    "test:search": "node scripts/check-search.ts"
   },
   "dependencies": {
+    "fuse.js": "^7.5.0",
     "next": "16.5.1",
     "react": "19.3.1",
     "react-dom": "19.3.1"

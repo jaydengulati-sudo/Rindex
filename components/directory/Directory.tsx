@@ -12,12 +12,14 @@ import {
   parseFilters,
   sortClubs,
 } from "@/lib/filters";
-import { taxonomy, trackCounts } from "@/lib/data";
+import { getTrack, taxonomy, trackCounts } from "@/lib/data";
+import { createSearcher } from "@/lib/search";
 import { useQueryString } from "@/lib/useQueryString";
 import ClubCard from "@/components/ClubCard";
 import FilterControls from "./FilterControls";
 import FilterSheet from "./FilterSheet";
 import ActiveFilters from "./ActiveFilters";
+import SearchBox from "./SearchBox";
 
 const VALID = {
   tracks: taxonomy.career_tracks.map((t) => t.id),
@@ -36,14 +38,20 @@ export default function Directory({ clubs }: { clubs: Club[] }) {
   const filters = useMemo(() => parseFilters(search, VALID), [search]);
   const setFilters = useCallback((next: FilterState) => setSearch(filtersToQuery(next)), [setSearch]);
 
-  const countFor = useCallback((f: FilterState) => clubs.filter((c) => matchesFilters(c, f)).length, [clubs]);
+  const searchClubs = useMemo(() => createSearcher(clubs, taxonomy), [clubs]);
+  const searching = filters.q.trim().length > 0;
+  const searchResult = useMemo(() => (searching ? searchClubs(filters.q) : null), [searchClubs, searching, filters.q]);
+  // Search first, then filters, then sort.
+  const pool = searchResult ? searchResult.clubs : clubs;
+
+  const countFor = useCallback((f: FilterState) => pool.filter((c) => matchesFilters(c, f)).length, [pool]);
 
   const sort = effectiveSort(filters);
   const results = useMemo(
-    () => sortClubs(clubs.filter((c) => matchesFilters(c, filters)), sort),
-    [clubs, filters, sort],
+    () => sortClubs(pool.filter((c) => matchesFilters(c, filters)), sort, searchResult?.rank),
+    [pool, filters, sort, searchResult],
   );
-  const searching = filters.q.trim().length > 0;
+  const synonymTracks = (searchResult?.matchedTracks ?? []).map(getTrack).filter((t) => t !== undefined);
   const sortOptions = (Object.keys(SORT_LABELS) as SortKey[]).filter((k) => k !== "match" || searching);
 
   return (
@@ -52,6 +60,10 @@ export default function Directory({ clubs }: { clubs: Club[] }) {
       <p className="mt-1 max-w-2xl text-ink-2">
         Every Recognized Student Organization on one page. Filter by career track, club type and time commitment.
       </p>
+
+      <div className="mt-6 max-w-2xl">
+        <SearchBox value={filters.q} onChange={(q) => setFilters({ ...filters, q })} />
+      </div>
 
       <div className="mt-8 lg:grid lg:grid-cols-[17rem_1fr] lg:gap-10">
         {/* Desktop filter column */}
@@ -89,6 +101,12 @@ export default function Directory({ clubs }: { clubs: Club[] }) {
           <div className="mt-4 empty:hidden">
             <ActiveFilters value={filters} onChange={setFilters} />
           </div>
+
+          {synonymTracks.length > 0 && results.length > 0 && (
+            <p className="mt-3 text-[0.9rem] text-ink-2">
+              Including clubs in {synonymTracks.map((t) => t.label).join(" and ")}.
+            </p>
+          )}
 
           {results.length > 0 ? (
             <ul className="mt-5 grid gap-4 sm:grid-cols-2">
