@@ -1,0 +1,788 @@
+{
+  "_note": "GENERATED FILE. Do not edit by hand. Edit data/clubs.csv, then run `npm run data`. Contains 25 PLACEHOLDER clubs (placeholder: true) that are made up for testing.",
+  "generated_at": "2026-12-14T19:29:22.028Z",
+  "clubs": [
+    {
+      "slug": "board-game-society",
+      "name": "Board Game Society",
+      "summary": "Weekly game nights with a library of over two hundred board games. No experience needed.",
+      "blueprint_category": [
+        "Social"
+      ],
+      "career_tracks": [
+        "general"
+      ],
+      "club_type": "social",
+      "commitment": "low",
+      "recruiting": "open",
+      "blueprint_url": "https://blueprint.uchicago.edu/organization/board-game-society",
+      "last_verified": "2026-10-01",
+      "keywords": [
+        "board games",
+        "games",
+        "social",
+        "hobby",
+        "fun"
+      ],
+      "meeting_info": "Fridays, 7 pm",
+      "listhost": "board-game-society-list@example.org",
+      "placeholder": true
+    },
+    {
+      "slug": "club-running",
+      "name": "Club Running",
+      "summary": "Group runs for all paces several times a week, plus optional races around Chicago.",
+      "blueprint_category": [
+        "Sports"
+      ],
+      "career_tracks": [
+        "general"
+      ],
+      "club_type": "sports",
+      "commitment": "medium",
+      "recruiting": "open",
+      "blueprint_url": "https://blueprint.uchicago.edu/organization/club-running",
+      "last_verified": "2026-09-20",
+      "keywords": [
+        "running",
+        "fitness",
+        "races",
+        "marathon",
+        "outdoors"
+      ],
+      "commitment_hours": "3-5 hrs/week",
+      "meeting_info": "Group runs Monday, Wednesday and Saturday mornings",
+      "instagram_url": "https://example.org/club-running/instagram",
+      "contact_email": "club-running@example.org",
+      "placeholder": true
+    },
+    {
+      "slug": "data-science-collective",
+      "name": "Data Science Collective",
+      "summary": "Members complete data projects for campus partners and host workshops on Python, statistics and machine learning.",
+      "blueprint_category": [
+        "Academic Interest"
+      ],
+      "career_tracks": [
+        "tech",
+        "physical-sciences"
+      ],
+      "club_type": "academic",
+      "commitment": "medium",
+      "recruiting": "open",
+      "blueprint_url": "https://blueprint.uchicago.edu/organization/data-science-collective",
+      "last_verified": "2026-10-22",
+      "keywords": [
+        "data science",
+        "machine learning",
+        "python",
+        "statistics",
+        "ai",
+        "analytics"
+      ],
+      "commitment_hours": "3-4 hrs/week",
+      "meeting_info": "Mondays, 7 pm",
+      "website_url": "https://example.org/data-science-collective",
+      "linkedin_url": "https://example.org/data-science-collective/linkedin",
+      "contact_email": "data-science-collective@example.org",
+      "bylaws_url": "https://blueprint.uchicago.edu/organization/data-science-collective/documents",
+      "year_founded": 2018,
+      "placeholder": true
+    },
+    {
+      "slug": "ellis-avenue-strategy-group",
+      "name": "Ellis Avenue Strategy Group",
+      "summary": "Pro bono strategy projects for startups and campus organizations, plus weekly case practice open to members.",
+      "blueprint_category": [
+        "Pre-Professional"
+      ],
+      "career_tracks": [
+        "consulting",
+        "entrepreneurship"
+      ],
+      "club_type": "professional",
+      "commitment": "medium",
+      "recruiting": "application",
+      "blueprint_url": "https://blueprint.uchicago.edu/organization/ellis-avenue-strategy-group",
+      "last_verified": "2026-11-02",
+      "keywords": [
+        "case practice",
+        "pro bono",
+        "strategy",
+        "startups"
+      ],
+      "commitment_hours": "3-5 hrs/week",
+      "recruiting_window": "Week 2, Autumn",
+      "meeting_info": "Thursdays, 7 pm",
+      "instagram_url": "https://example.org/ellis-avenue-strategy-group/instagram",
+      "contact_email": "ellis-avenue-strategy-group@example.org",
+      "bylaws_url": "https://blueprint.uchicago.edu/organization/ellis-avenue-strategy-group/documents",
+      "year_founded": 2019,
+      "placeholder": true
+    },
+    {
+      "slug": "founders-workshop",
+      "name": "Founders' Workshop",
+      "summary": "A weekly build night for students starting companies or side projects, with demo days each quarter.",
+      "blueprint_category": [
+        "Pre-Professional",
+        "Social"
+      ],
+      "career_tracks": [
+        "entrepreneurship",
+        "tech"
+      ],
+      "club_type": "professional",
+      "commitment": "medium",
+      "recruiting": "open",
+      "blueprint_url": "https://blueprint.uchicago.edu/organization/founders-workshop",
+      "last_verified": "2026-12-08",
+      "keywords": [
+        "startup",
+        "side project",
+        "demo day",
+        "founder",
+        "product",
+        "build"
+      ],
+      "commitment_hours": "2-4 hrs/week",
+      "meeting_info": "Fridays, 6 pm",
+      "website_url": "https://example.org/founders-workshop",
+      "instagram_url": "https://example.org/founders-workshop/instagram",
+      "listhost": "founders-workshop-list@example.org",
+      "bylaws_url": "https://blueprint.uchicago.edu/organization/founders-workshop/documents",
+      "year_founded": 2020,
+      "placeholder": true
+    },
+    {
+      "slug": "free-clinic-volunteer-corps",
+      "name": "Free Clinic Volunteer Corps",
+      "summary": "Trained student volunteers staff a free community health clinic on the South Side.",
+      "blueprint_category": [
+        "Community Service"
+      ],
+      "career_tracks": [
+        "prehealth",
+        "education"
+      ],
+      "club_type": "service",
+      "commitment": "high",
+      "recruiting": "application",
+      "blueprint_url": "https://blueprint.uchicago.edu/organization/free-clinic-volunteer-corps",
+      "last_verified": "2026-11-28",
+      "keywords": [
+        "clinical",
+        "volunteer",
+        "patients",
+        "community health",
+        "healthcare"
+      ],
+      "commitment_hours": "5-6 hrs/week",
+      "recruiting_window": "Weeks 1-3, Autumn",
+      "meeting_info": "Weekly clinic shift, Saturday mornings",
+      "contact_email": "free-clinic-volunteer-corps@example.org",
+      "bylaws_url": "https://blueprint.uchicago.edu/organization/free-clinic-volunteer-corps/documents",
+      "year_founded": 2005,
+      "placeholder": true
+    },
+    {
+      "slug": "global-health-alliance",
+      "name": "Global Health Alliance",
+      "summary": "A discussion and advocacy group on health equity, with fundraising for partner organizations abroad.",
+      "blueprint_category": [
+        "Community Service",
+        "Political"
+      ],
+      "career_tracks": [
+        "prehealth",
+        "policy"
+      ],
+      "club_type": "service",
+      "commitment": "medium",
+      "recruiting": "open",
+      "blueprint_url": "https://blueprint.uchicago.edu/organization/global-health-alliance",
+      "last_verified": "2026-10-05",
+      "keywords": [
+        "global health",
+        "public health",
+        "health equity",
+        "advocacy"
+      ],
+      "commitment_hours": "2-4 hrs/week",
+      "meeting_info": "Sundays, 3 pm",
+      "instagram_url": "https://example.org/global-health-alliance/instagram",
+      "listhost": "global-health-alliance-list@example.org",
+      "bylaws_url": "https://blueprint.uchicago.edu/organization/global-health-alliance/documents",
+      "placeholder": true
+    },
+    {
+      "slug": "hyde-park-hackers",
+      "name": "Hyde Park Hackers",
+      "summary": "Casual coding nights, hackathon teams and workshops for programmers of every level.",
+      "blueprint_category": [
+        "Academic Interest"
+      ],
+      "career_tracks": [
+        "tech"
+      ],
+      "club_type": "academic",
+      "commitment": "low",
+      "recruiting": "open",
+      "blueprint_url": "https://blueprint.uchicago.edu/organization/hyde-park-hackers",
+      "last_verified": "2026-11-12",
+      "keywords": [
+        "coding",
+        "hackathon",
+        "software",
+        "programming",
+        "web development",
+        "beginner friendly"
+      ],
+      "meeting_info": "Tuesdays, 8 pm",
+      "website_url": "https://example.org/hyde-park-hackers",
+      "instagram_url": "https://example.org/hyde-park-hackers/instagram",
+      "listhost": "hyde-park-hackers-list@example.org",
+      "bylaws_url": "https://blueprint.uchicago.edu/organization/hyde-park-hackers/documents",
+      "year_founded": 2013,
+      "placeholder": true
+    },
+    {
+      "slug": "hyde-park-investment-society",
+      "name": "Hyde Park Investment Society",
+      "summary": "An open-membership club for anyone curious about markets, with weekly talks and a friendly stock pitch competition.",
+      "blueprint_category": [
+        "Pre-Professional"
+      ],
+      "career_tracks": [
+        "finance"
+      ],
+      "club_type": "professional",
+      "commitment": "medium",
+      "recruiting": "open",
+      "blueprint_url": "https://blueprint.uchicago.edu/organization/hyde-park-investment-society",
+      "last_verified": "2026-11-18",
+      "keywords": [
+        "stocks",
+        "markets",
+        "personal finance",
+        "stock pitch",
+        "beginner friendly"
+      ],
+      "commitment_hours": "2-3 hrs/week",
+      "meeting_info": "Wednesdays, 6 pm",
+      "website_url": "https://example.org/hyde-park-investment-society",
+      "instagram_url": "https://example.org/hyde-park-investment-society/instagram",
+      "listhost": "hyde-park-investment-society-list@example.org",
+      "bylaws_url": "https://blueprint.uchicago.edu/organization/hyde-park-investment-society/documents",
+      "year_founded": 2015,
+      "placeholder": true
+    },
+    {
+      "slug": "lakeshore-consulting-group",
+      "name": "Lakeshore Consulting Group",
+      "summary": "Students work in small teams on paid projects for Chicago businesses and nonprofits, guided by alumni mentors.",
+      "blueprint_category": [
+        "Pre-Professional"
+      ],
+      "career_tracks": [
+        "consulting"
+      ],
+      "club_type": "professional",
+      "commitment": "high",
+      "recruiting": "application",
+      "blueprint_url": "https://blueprint.uchicago.edu/organization/lakeshore-consulting-group",
+      "last_verified": "2026-12-05",
+      "keywords": [
+        "case interview",
+        "client projects",
+        "mbb",
+        "strategy",
+        "management consulting"
+      ],
+      "description": "Each quarter the group takes on four to six client engagements. Consultants learn to structure problems, analyze data and present recommendations to client leadership. Case interview preparation is offered to all members before recruiting season.",
+      "commitment_hours": "6-10 hrs/week",
+      "recruiting_window": "Weeks 2-4, Autumn and Winter",
+      "meeting_info": "Sundays, 4 pm",
+      "website_url": "https://example.org/lakeshore-consulting-group",
+      "linkedin_url": "https://example.org/lakeshore-consulting-group/linkedin",
+      "contact_email": "lakeshore-consulting-group@example.org",
+      "bylaws_url": "https://blueprint.uchicago.edu/organization/lakeshore-consulting-group/documents",
+      "year_founded": 2011,
+      "placeholder": true
+    },
+    {
+      "slug": "lakeside-voices-a-cappella",
+      "name": "Lakeside Voices A Cappella",
+      "summary": "A co-ed a cappella group that performs pop arrangements at campus concerts and competitions.",
+      "blueprint_category": [
+        "Performing Arts"
+      ],
+      "career_tracks": [
+        "arts"
+      ],
+      "club_type": "performance",
+      "commitment": "high",
+      "recruiting": "audition",
+      "blueprint_url": "https://blueprint.uchicago.edu/organization/lakeside-voices-a-cappella",
+      "last_verified": "2026-11-10",
+      "keywords": [
+        "a cappella",
+        "singing",
+        "music",
+        "concerts",
+        "vocal"
+      ],
+      "commitment_hours": "6 hrs/week",
+      "recruiting_window": "Week 1, Autumn",
+      "meeting_info": "Rehearsals Monday and Thursday, 8 pm",
+      "instagram_url": "https://example.org/lakeside-voices-a-cappella/instagram",
+      "contact_email": "lakeside-voices-a-cappella@example.org",
+      "bylaws_url": "https://blueprint.uchicago.edu/organization/lakeside-voices-a-cappella/documents",
+      "year_founded": 2003,
+      "placeholder": true
+    },
+    {
+      "slug": "midway-capital-partners",
+      "name": "Midway Capital Partners",
+      "summary": "A student-run investment fund that manages a real portfolio and trains members in equity research and valuation.",
+      "blueprint_category": [
+        "Pre-Professional",
+        "Academic Interest"
+      ],
+      "career_tracks": [
+        "finance"
+      ],
+      "club_type": "professional",
+      "commitment": "high",
+      "recruiting": "application",
+      "blueprint_url": "https://blueprint.uchicago.edu/organization/midway-capital-partners",
+      "last_verified": "2026-12-01",
+      "keywords": [
+        "equity research",
+        "stock pitch",
+        "valuation",
+        "portfolio",
+        "financial modeling",
+        "investment banking"
+      ],
+      "description": "Members join one of four sector teams, research companies, and pitch investments to the full fund each quarter. New analysts complete a five-week training program on accounting, valuation and financial modeling before joining a team. Alumni have gone on to roles in investment banking, asset management and hedge funds.",
+      "commitment_hours": "6-8 hrs/week",
+      "recruiting_window": "Weeks 1-3, Autumn",
+      "meeting_info": "Tuesdays and Thursdays, 7 pm",
+      "website_url": "https://example.org/midway-capital-partners",
+      "linkedin_url": "https://example.org/midway-capital-partners/linkedin",
+      "contact_email": "midway-capital-partners@example.org",
+      "bylaws_url": "https://blueprint.uchicago.edu/organization/midway-capital-partners/documents",
+      "year_founded": 2009,
+      "placeholder": true
+    },
+    {
+      "slug": "midway-rocketry",
+      "name": "Midway Rocketry",
+      "summary": "An engineering team that designs, builds and launches high-power rockets for national competitions.",
+      "blueprint_category": [
+        "Academic Interest"
+      ],
+      "career_tracks": [
+        "physical-sciences",
+        "tech"
+      ],
+      "club_type": "academic",
+      "commitment": "high",
+      "recruiting": "application",
+      "blueprint_url": "https://blueprint.uchicago.edu/organization/midway-rocketry",
+      "last_verified": "2026-09-30",
+      "keywords": [
+        "rocketry",
+        "engineering",
+        "aerospace",
+        "competition",
+        "build"
+      ],
+      "description": "Subteams cover propulsion, avionics, structures and recovery. No prior experience is required, but members commit to weekly build sessions and spring launch trips.",
+      "commitment_hours": "6-8 hrs/week",
+      "recruiting_window": "Weeks 1-4, Autumn",
+      "meeting_info": "Saturdays, 1 pm",
+      "instagram_url": "https://example.org/midway-rocketry/instagram",
+      "contact_email": "midway-rocketry@example.org",
+      "bylaws_url": "https://blueprint.uchicago.edu/organization/midway-rocketry/documents",
+      "year_founded": 2016,
+      "placeholder": true
+    },
+    {
+      "slug": "mock-trial-team",
+      "name": "Mock Trial Team",
+      "summary": "A competitive team that argues fictional cases as attorneys and witnesses in tournaments across the country.",
+      "blueprint_category": [
+        "Academic Interest"
+      ],
+      "career_tracks": [
+        "law"
+      ],
+      "club_type": "academic",
+      "commitment": "high",
+      "recruiting": "tryout",
+      "blueprint_url": "https://blueprint.uchicago.edu/organization/mock-trial-team",
+      "last_verified": "2026-11-20",
+      "keywords": [
+        "mock trial",
+        "litigation",
+        "courtroom",
+        "public speaking",
+        "competition"
+      ],
+      "description": "Members prepare case materials over the autumn and compete from winter through spring. Tryouts involve a short opening statement and a witness exercise.",
+      "commitment_hours": "6-10 hrs/week",
+      "recruiting_window": "Weeks 2-3, Autumn",
+      "meeting_info": "Monday, Wednesday and Sunday evenings",
+      "instagram_url": "https://example.org/mock-trial-team/instagram",
+      "contact_email": "mock-trial-team@example.org",
+      "bylaws_url": "https://blueprint.uchicago.edu/organization/mock-trial-team/documents",
+      "year_founded": 1999,
+      "placeholder": true
+    },
+    {
+      "slug": "model-united-nations",
+      "name": "Model United Nations",
+      "summary": "Students represent countries at simulated UN conferences and help run a large conference for high schoolers.",
+      "blueprint_category": [
+        "Political",
+        "Academic Interest"
+      ],
+      "career_tracks": [
+        "policy",
+        "law"
+      ],
+      "club_type": "political",
+      "commitment": "high",
+      "recruiting": "application",
+      "blueprint_url": "https://blueprint.uchicago.edu/organization/model-united-nations",
+      "last_verified": "2026-11-15",
+      "keywords": [
+        "model un",
+        "diplomacy",
+        "international relations",
+        "debate",
+        "public speaking"
+      ],
+      "commitment_hours": "5-8 hrs/week",
+      "recruiting_window": "Weeks 1-2, Autumn",
+      "meeting_info": "Wednesdays, 8 pm",
+      "website_url": "https://example.org/model-united-nations",
+      "instagram_url": "https://example.org/model-united-nations/instagram",
+      "contact_email": "model-united-nations@example.org",
+      "bylaws_url": "https://blueprint.uchicago.edu/organization/model-united-nations/documents",
+      "year_founded": 1990,
+      "placeholder": true
+    },
+    {
+      "slug": "pan-asian-cultural-alliance",
+      "name": "Pan-Asian Cultural Alliance",
+      "summary": "A community for students of Asian heritage and anyone interested, with cultural nights, food and a big spring show.",
+      "blueprint_category": [
+        "Cultural"
+      ],
+      "career_tracks": [
+        "general"
+      ],
+      "club_type": "cultural",
+      "commitment": "unrated",
+      "recruiting": "unknown",
+      "blueprint_url": "https://blueprint.uchicago.edu/organization/pan-asian-cultural-alliance",
+      "last_verified": "2026-09-15",
+      "keywords": [
+        "culture",
+        "community",
+        "food",
+        "cultural show",
+        "heritage"
+      ],
+      "instagram_url": "https://example.org/pan-asian-cultural-alliance/instagram",
+      "listhost": "pan-asian-cultural-alliance-list@example.org",
+      "placeholder": true
+    },
+    {
+      "slug": "pre-law-society",
+      "name": "Pre-Law Society",
+      "summary": "Resources for students considering law school, including LSAT workshops, admissions panels and lawyer speakers.",
+      "blueprint_category": [
+        "Pre-Professional"
+      ],
+      "career_tracks": [
+        "law"
+      ],
+      "club_type": "professional",
+      "commitment": "medium",
+      "recruiting": "open",
+      "blueprint_url": "https://blueprint.uchicago.edu/organization/pre-law-society",
+      "last_verified": "2026-12-03",
+      "keywords": [
+        "prelaw",
+        "lsat",
+        "law school",
+        "lawyer",
+        "admissions"
+      ],
+      "commitment_hours": "1-3 hrs/week",
+      "meeting_info": "Every other Tuesday, 6 pm",
+      "website_url": "https://example.org/pre-law-society",
+      "contact_email": "pre-law-society@example.org",
+      "listhost": "pre-law-society-list@example.org",
+      "bylaws_url": "https://blueprint.uchicago.edu/organization/pre-law-society/documents",
+      "year_founded": 2001,
+      "placeholder": true
+    },
+    {
+      "slug": "pre-medical-society",
+      "name": "Pre-Medical Society",
+      "summary": "Guidance on the path to medical school, from MCAT prep and shadowing to applications, with physician speakers.",
+      "blueprint_category": [
+        "Pre-Professional"
+      ],
+      "career_tracks": [
+        "prehealth"
+      ],
+      "club_type": "professional",
+      "commitment": "medium",
+      "recruiting": "open",
+      "blueprint_url": "https://blueprint.uchicago.edu/organization/pre-medical-society",
+      "last_verified": "2026-12-10",
+      "keywords": [
+        "premed",
+        "mcat",
+        "medical school",
+        "shadowing",
+        "physician",
+        "doctor"
+      ],
+      "description": "The society runs MCAT study groups, a physician shadowing program and an application mentorship program pairing first-years with seniors who have been admitted to medical school.",
+      "commitment_hours": "2-3 hrs/week",
+      "meeting_info": "Thursdays, 6 pm",
+      "website_url": "https://example.org/pre-medical-society",
+      "instagram_url": "https://example.org/pre-medical-society/instagram",
+      "contact_email": "pre-medical-society@example.org",
+      "listhost": "pre-medical-society-list@example.org",
+      "bylaws_url": "https://blueprint.uchicago.edu/organization/pre-medical-society/documents",
+      "year_founded": 1992,
+      "placeholder": true
+    },
+    {
+      "slug": "quadrangle-economics-forum",
+      "name": "Quadrangle Economics Forum",
+      "summary": "Reading groups and speaker nights on economic theory and current policy debates, open to all majors.",
+      "blueprint_category": [
+        "Academic Interest"
+      ],
+      "career_tracks": [
+        "finance",
+        "policy"
+      ],
+      "club_type": "academic",
+      "commitment": "low",
+      "recruiting": "open",
+      "blueprint_url": "https://blueprint.uchicago.edu/organization/quadrangle-economics-forum",
+      "last_verified": "2026-10-30",
+      "keywords": [
+        "economics",
+        "econ",
+        "reading group",
+        "monetary policy",
+        "behavioral economics"
+      ],
+      "meeting_info": "Every other Monday, 5:30 pm",
+      "contact_email": "quadrangle-economics-forum@example.org",
+      "bylaws_url": "https://blueprint.uchicago.edu/organization/quadrangle-economics-forum/documents",
+      "year_founded": 1998,
+      "placeholder": true
+    },
+    {
+      "slug": "south-side-tutoring-collective",
+      "name": "South Side Tutoring Collective",
+      "summary": "Volunteers tutor and mentor elementary and middle school students at partner schools near campus.",
+      "blueprint_category": [
+        "Community Service"
+      ],
+      "career_tracks": [
+        "education"
+      ],
+      "club_type": "service",
+      "commitment": "medium",
+      "recruiting": "open",
+      "blueprint_url": "https://blueprint.uchicago.edu/organization/south-side-tutoring-collective",
+      "last_verified": "2026-11-05",
+      "keywords": [
+        "tutoring",
+        "mentoring",
+        "teaching",
+        "volunteer",
+        "kids",
+        "schools"
+      ],
+      "commitment_hours": "2-3 hrs/week",
+      "meeting_info": "Weekday afternoons, choose one slot",
+      "website_url": "https://example.org/south-side-tutoring-collective",
+      "contact_email": "south-side-tutoring-collective@example.org",
+      "listhost": "south-side-tutoring-collective-list@example.org",
+      "bylaws_url": "https://blueprint.uchicago.edu/organization/south-side-tutoring-collective/documents",
+      "year_founded": 2008,
+      "placeholder": true
+    },
+    {
+      "slug": "synthetic-biology-design-team",
+      "name": "Synthetic Biology Design Team",
+      "summary": "Students design and run an original synthetic biology research project and present it at an international competition.",
+      "blueprint_category": [
+        "Academic Interest"
+      ],
+      "career_tracks": [
+        "life-sciences",
+        "physical-sciences"
+      ],
+      "club_type": "academic",
+      "commitment": "high",
+      "recruiting": "application",
+      "blueprint_url": "https://blueprint.uchicago.edu/organization/synthetic-biology-design-team",
+      "last_verified": "2026-11-08",
+      "keywords": [
+        "synthetic biology",
+        "biotech",
+        "lab",
+        "research",
+        "genetics",
+        "competition"
+      ],
+      "commitment_hours": "8-10 hrs/week",
+      "recruiting_window": "Winter Quarter",
+      "contact_email": "synthetic-biology-design-team@example.org",
+      "bylaws_url": "https://blueprint.uchicago.edu/organization/synthetic-biology-design-team/documents",
+      "year_founded": 2014,
+      "placeholder": true
+    },
+    {
+      "slug": "the-quad-weekly",
+      "name": "The Quad Weekly",
+      "summary": "A student newspaper covering campus and neighborhood news, with sections for news, arts, sports and opinion.",
+      "blueprint_category": [
+        "Publication"
+      ],
+      "career_tracks": [
+        "media"
+      ],
+      "club_type": "media",
+      "commitment": "medium",
+      "recruiting": "open",
+      "blueprint_url": "https://blueprint.uchicago.edu/organization/the-quad-weekly",
+      "last_verified": "2026-12-06",
+      "keywords": [
+        "newspaper",
+        "journalism",
+        "reporting",
+        "writing",
+        "photography",
+        "editing"
+      ],
+      "commitment_hours": "2-6 hrs/week",
+      "meeting_info": "Story meetings Sundays, 5 pm",
+      "website_url": "https://example.org/the-quad-weekly",
+      "instagram_url": "https://example.org/the-quad-weekly/instagram",
+      "contact_email": "the-quad-weekly@example.org",
+      "bylaws_url": "https://blueprint.uchicago.edu/organization/the-quad-weekly/documents",
+      "year_founded": 1994,
+      "placeholder": true
+    },
+    {
+      "slug": "undergraduate-neuroscience-society",
+      "name": "Undergraduate Neuroscience Society",
+      "summary": "Talks with faculty researchers, lab-matching help and social events for students interested in the brain.",
+      "blueprint_category": [
+        "Academic Interest"
+      ],
+      "career_tracks": [
+        "life-sciences",
+        "prehealth"
+      ],
+      "club_type": "academic",
+      "commitment": "low",
+      "recruiting": "open",
+      "blueprint_url": "https://blueprint.uchicago.edu/organization/undergraduate-neuroscience-society",
+      "last_verified": "2026-10-15",
+      "keywords": [
+        "neuroscience",
+        "research",
+        "lab",
+        "brain",
+        "faculty talks"
+      ],
+      "meeting_info": "Every other Wednesday, 6 pm",
+      "instagram_url": "https://example.org/undergraduate-neuroscience-society/instagram",
+      "listhost": "undergraduate-neuroscience-society-list@example.org",
+      "bylaws_url": "https://blueprint.uchicago.edu/organization/undergraduate-neuroscience-society/documents",
+      "placeholder": true
+    },
+    {
+      "slug": "undergraduate-policy-review",
+      "name": "Undergraduate Policy Review",
+      "summary": "A student journal that publishes research and commentary on public policy each quarter.",
+      "blueprint_category": [
+        "Publication",
+        "Political"
+      ],
+      "career_tracks": [
+        "policy",
+        "media"
+      ],
+      "club_type": "media",
+      "commitment": "medium",
+      "recruiting": "application",
+      "blueprint_url": "https://blueprint.uchicago.edu/organization/undergraduate-policy-review",
+      "last_verified": "2026-10-28",
+      "keywords": [
+        "journal",
+        "public policy",
+        "editing",
+        "writing",
+        "research"
+      ],
+      "commitment_hours": "3-5 hrs/week",
+      "recruiting_window": "Week 3, each quarter",
+      "website_url": "https://example.org/undergraduate-policy-review",
+      "contact_email": "undergraduate-policy-review@example.org",
+      "bylaws_url": "https://blueprint.uchicago.edu/organization/undergraduate-policy-review/documents",
+      "year_founded": 2012,
+      "placeholder": true
+    },
+    {
+      "slug": "woodlawn-venture-lab",
+      "name": "Woodlawn Venture Lab",
+      "summary": "Members source and evaluate early-stage startups alongside partners at Chicago venture firms.",
+      "blueprint_category": [
+        "Pre-Professional"
+      ],
+      "career_tracks": [
+        "entrepreneurship",
+        "finance"
+      ],
+      "club_type": "professional",
+      "commitment": "medium",
+      "recruiting": "application",
+      "blueprint_url": "https://blueprint.uchicago.edu/organization/woodlawn-venture-lab",
+      "last_verified": "2026-11-25",
+      "keywords": [
+        "venture capital",
+        "vc",
+        "startups",
+        "investment memo",
+        "founders"
+      ],
+      "description": "Analysts screen startup pitches, write investment memos and sit in on partner meetings. The lab runs a speaker series with founders and investors that is open to the whole campus.",
+      "commitment_hours": "4-5 hrs/week",
+      "recruiting_window": "Weeks 1-2, Autumn",
+      "website_url": "https://example.org/woodlawn-venture-lab",
+      "linkedin_url": "https://example.org/woodlawn-venture-lab/linkedin",
+      "contact_email": "woodlawn-venture-lab@example.org",
+      "bylaws_url": "https://blueprint.uchicago.edu/organization/woodlawn-venture-lab/documents",
+      "year_founded": 2017,
+      "placeholder": true
+    }
+  ]
+}

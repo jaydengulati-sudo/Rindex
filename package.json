@@ -6,7 +6,10 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "data": "node scripts/csv-to-json.ts",
+    "data:check": "node scripts/csv-to-json.ts --check",
+    "auto-tag": "node scripts/auto-tag.ts"
   },
   "dependencies": {
     "next": "16.5.1",
@@ -22,5 +25,6 @@
     "eslint-config-next": "16.5.1",
     "tailwindcss": "4.3.3",
     "typescript": "^5"
-  }
+  },
+  "type": "module"
 }
