@@ -17,9 +17,8 @@ npm run dev      # starts the site at http://localhost:3000
 
 Press `Ctrl + C` in the terminal to stop it.
 
-While `npm run dev` is running, a small "Font (dev)" dropdown in the bottom
-right corner lets you switch between the four font options. It never appears
-on the live site.
+The site uses EB Garamond for headings and Source Serif 4 for body text
+(font option B), loaded through `next/font/google`.
 
 ## Other commands
 
@@ -140,3 +139,22 @@ The 25 clubs in `data/clubs.csv` are **made-up placeholders** (`placeholder`
 is `true`) so the site can be built and tested. Their links point to
 example.org or to Blueprint addresses that do not exist. Replace them with
 real clubs before launch.
+
+## Before going public
+
+These are the open items from the build. None of them block the site from
+running.
+
+1. **Correction form.** Make the Google Form for club updates and paste its
+   link into `CORRECTION_FORM_URL` in `lib/site.ts`. Until then, "Suggest an
+   update" links go to a placeholder address.
+2. **Real club data.** Replace the 25 placeholder rows in `data/clubs.csv`
+   (see "Adding or editing a club"). The "Preview" banners disappear on their
+   own once no row has `placeholder` set to `true`.
+3. **Custom domain (optional).** If you add one in Vercel, also add an
+   environment variable `NEXT_PUBLIC_SITE_URL` set to the full address (for
+   example `https://rindex.org`) so the sitemap uses it.
+4. **University approval.** Keep the footer disclaimer until the University
+   gives written approval, and be ready to rename to "Rindex" alone if asked.
+5. **License.** No license file has been added. Add one only after you
+   confirm code ownership.

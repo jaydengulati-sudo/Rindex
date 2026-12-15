@@ -4,7 +4,7 @@ export default function SiteHeader() {
   return (
     <header className="border-b border-maroon/30">
       <div className="mx-auto flex max-w-6xl items-end justify-between gap-4 px-5 py-4">
-        <Link href="/" className="group no-underline" aria-label="The UChicago Rindex, home">
+        <Link href="/" className="group no-underline">
           <span className="block font-heading text-[0.8rem] tracking-[0.06em] text-ink-2 [font-variant:small-caps]">
             The UChicago
           </span>

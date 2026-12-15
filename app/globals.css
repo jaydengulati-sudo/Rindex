@@ -19,30 +19,9 @@
   --color-commit-medium: #c9a227;
   --color-commit-high: #800000;
 
-  --font-heading: var(--rx-heading);
-  --font-body: var(--rx-body);
-}
-
-/*
-  Font options (spec Section 3). The <html> element carries
-  data-font="a" | "b" | "c" | "d". Option B is the default.
-*/
-:root,
-[data-font="b"] {
-  --rx-heading: var(--font-eb-garamond), "Times New Roman", Times, serif;
-  --rx-body: var(--font-source-serif), "Times New Roman", Times, serif;
-}
-[data-font="a"] {
-  --rx-heading: var(--font-eb-garamond), "Times New Roman", Times, serif;
-  --rx-body: var(--font-eb-garamond), "Times New Roman", Times, serif;
-}
-[data-font="c"] {
-  --rx-heading: var(--font-cormorant), "Times New Roman", Times, serif;
-  --rx-body: var(--font-eb-garamond), "Times New Roman", Times, serif;
-}
-[data-font="d"] {
-  --rx-heading: "Times New Roman", Times, serif;
-  --rx-body: "Times New Roman", Times, serif;
+  /* Font option B (chosen by Jayden): EB Garamond headings, Source Serif 4 body. */
+  --font-heading: var(--font-eb-garamond), "Times New Roman", Times, serif;
+  --font-body: var(--font-source-serif), "Times New Roman", Times, serif;
 }
 
 @layer base {
