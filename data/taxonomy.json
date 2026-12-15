@@ -6,6 +6,10 @@
       "short_label": "Finance",
       "description": "Banking, investing, trading and economics.",
       "career_oriented": true,
+      "related_tracks": [
+        "consulting",
+        "entrepreneurship"
+      ],
       "synonyms": [
         "finance",
         "financial",
@@ -39,6 +43,10 @@
       "short_label": "Consulting",
       "description": "Management consulting, strategy and case work.",
       "career_oriented": true,
+      "related_tracks": [
+        "finance",
+        "entrepreneurship"
+      ],
       "synonyms": [
         "consulting",
         "consultant",
@@ -57,6 +65,10 @@
       "short_label": "Entrepreneurship",
       "description": "Starting companies, venture capital and building products.",
       "career_oriented": true,
+      "related_tracks": [
+        "tech",
+        "finance"
+      ],
       "synonyms": [
         "entrepreneurship",
         "entrepreneur",
@@ -80,6 +92,10 @@
       "short_label": "Tech & Data",
       "description": "Software, computer science, data and AI.",
       "career_oriented": true,
+      "related_tracks": [
+        "physical-sciences",
+        "entrepreneurship"
+      ],
       "synonyms": [
         "tech",
         "technology",
@@ -113,6 +129,10 @@
       "short_label": "Pre-Health",
       "description": "Medicine, nursing, public health and clinical work.",
       "career_oriented": true,
+      "related_tracks": [
+        "life-sciences",
+        "education"
+      ],
       "synonyms": [
         "prehealth",
         "pre health",
@@ -144,6 +164,10 @@
       "short_label": "Life Sciences",
       "description": "Biology, neuroscience, biotech and lab research.",
       "career_oriented": true,
+      "related_tracks": [
+        "prehealth",
+        "physical-sciences"
+      ],
       "synonyms": [
         "life sciences",
         "research",
@@ -170,6 +194,10 @@
       "short_label": "Physical Sciences",
       "description": "Physics, math, astronomy, chemistry and engineering.",
       "career_oriented": true,
+      "related_tracks": [
+        "tech",
+        "life-sciences"
+      ],
       "synonyms": [
         "physical sciences",
         "physics",
@@ -194,6 +222,9 @@
       "short_label": "Law",
       "description": "Law school, legal careers and advocacy in court.",
       "career_oriented": true,
+      "related_tracks": [
+        "policy"
+      ],
       "synonyms": [
         "law",
         "prelaw",
@@ -216,6 +247,10 @@
       "short_label": "Policy",
       "description": "Public policy, government, diplomacy and international relations.",
       "career_oriented": true,
+      "related_tracks": [
+        "law",
+        "media"
+      ],
       "synonyms": [
         "policy",
         "government",
@@ -242,6 +277,10 @@
       "short_label": "Media",
       "description": "Writing, reporting, editing, broadcasting and publishing.",
       "career_oriented": true,
+      "related_tracks": [
+        "arts",
+        "policy"
+      ],
       "synonyms": [
         "media",
         "journalism",
@@ -269,6 +308,9 @@
       "short_label": "Arts",
       "description": "Music, theater, dance, visual arts and creative work.",
       "career_oriented": true,
+      "related_tracks": [
+        "media"
+      ],
       "synonyms": [
         "arts",
         "art",
@@ -299,6 +341,10 @@
       "short_label": "Education & Service",
       "description": "Teaching, tutoring, mentoring and community service.",
       "career_oriented": true,
+      "related_tracks": [
+        "policy",
+        "prehealth"
+      ],
       "synonyms": [
         "education",
         "teaching",
@@ -322,6 +368,7 @@
       "short_label": "General",
       "description": "Clubs for fun, friendship and community, open to everyone.",
       "career_oriented": false,
+      "related_tracks": [],
       "synonyms": [
         "general",
         "fun",

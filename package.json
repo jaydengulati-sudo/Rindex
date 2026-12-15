@@ -10,7 +10,8 @@
     "data": "node scripts/csv-to-json.ts",
     "data:check": "node scripts/csv-to-json.ts --check",
     "auto-tag": "node scripts/auto-tag.ts",
-    "test:search": "node scripts/check-search.ts"
+    "test:search": "node scripts/check-search.ts",
+    "test:match": "node scripts/check-match.ts"
   },
   "dependencies": {
     "fuse.js": "^7.5.0",

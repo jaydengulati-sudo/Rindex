@@ -82,6 +82,8 @@ export interface Track extends TaxonomyEntry<TrackId> {
   short_label: string;
   /** Career Match adds +1 for "professional" clubs only when this is true. */
   career_oriented: boolean;
+  /** Nearby tracks Career Match draws on when this track has few clubs. */
+  related_tracks: TrackId[];
 }
 
 export interface CommitmentLevel extends TaxonomyEntry<Commitment> {

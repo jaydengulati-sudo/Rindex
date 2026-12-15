@@ -27,6 +27,7 @@ on the live site.
 npm run build    # builds the production version (Vercel runs this too)
 npm run lint     # checks the code for common mistakes
 npm run test:search  # checks that searches like "premed" and "consultng" work
+npm run test:match   # checks Career Match on the test phrases from the spec
 ```
 
 ## How search works
@@ -56,6 +57,20 @@ To teach search a new word, add it to the right track's `synonyms` list in
 | `data/taxonomy.json` | Career tracks, club types, commitment levels and search synonyms. |
 | `lib/` | Shared code: data types, data access, text matching. |
 | `scripts/` | Data tools (see below). |
+
+## How Career Match works
+
+Career Match (`/match`) is rules-based and runs in the browser. The logic is
+in `lib/match.ts`, in one function called `getRecommendations`, so a later
+version can swap in an AI model without changing the page.
+
+1. The student's words are matched against each career track's synonyms in
+   `data/taxonomy.json`. Quick-pick chips count as strong matches.
+2. The top 1 to 3 tracks are kept.
+3. Clubs score +3 per matching track, +1 if pre-professional, and +1 if
+   their keywords appear in what the student typed.
+4. It returns 5 to 8 clubs grouped by track. If a track has too few clubs,
+   it tops up from that track's `related_tracks` in `taxonomy.json`.
 
 ## Adding or editing a club
 
