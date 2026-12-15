@@ -19,6 +19,7 @@ import { CORRECTION_FORM_URL } from "@/lib/site";
 import type { Club } from "@/lib/types";
 import ClubCard from "@/components/ClubCard";
 import CommitmentIndicator from "@/components/CommitmentIndicator";
+import PlaceholderNotice from "@/components/PlaceholderNotice";
 
 // Render the whole page before responding, so a club that does not exist
 // gets a real 404 status (not a 200 with "not found" text).
@@ -50,11 +51,7 @@ export default async function ClubPage({ params }: PageProps<"/clubs/[slug]">) {
         All clubs
       </Link>
 
-      {club.placeholder && (
-        <p className="mt-4 rounded-sm border border-commit-medium/60 bg-subtle px-4 py-2.5 text-[0.9rem] text-ink-2">
-          This is a made-up placeholder club used to test the site. Real club listings are coming soon.
-        </p>
-      )}
+      {club.placeholder && <PlaceholderNotice className="mt-4" />}
 
       {/* Name, summary, tracks, type */}
       <header className="mt-4">
@@ -64,7 +61,7 @@ export default async function ClubPage({ params }: PageProps<"/clubs/[slug]">) {
           {tracks.map((t) => (
             <Link
               key={t.id}
-              href={`/clubs?track=${t.id}`}
+              href={`/tracks/${t.id}`}
               className="label-caps inline-flex min-h-9 items-center rounded-full bg-tint px-3 text-maroon no-underline hover:bg-maroon hover:text-paper"
             >
               {t.label}

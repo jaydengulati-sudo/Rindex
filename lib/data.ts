@@ -64,3 +64,6 @@ export function relatedClubs(club: Club, limit = 4): Club[] {
     .slice(0, limit)
     .map((x) => x.c);
 }
+
+/** True while the data file still contains made-up demo clubs. */
+export const hasPlaceholders = clubs.some((c) => c.placeholder);
