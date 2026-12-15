@@ -45,3 +45,22 @@ export function trackCounts(): Record<TrackId, number> {
   for (const c of clubs) for (const t of c.career_tracks) counts[t]++;
   return counts;
 }
+
+/**
+ * Up to `limit` clubs sharing a career track with `club`.
+ * Ranked by how many tracks they share, then by sharing the main track, then by name.
+ */
+export function relatedClubs(club: Club, limit = 4): Club[] {
+  const mine = new Set(club.career_tracks);
+  return clubs
+    .filter((c) => c.slug !== club.slug)
+    .map((c) => ({
+      c,
+      shared: c.career_tracks.filter((t) => mine.has(t)).length,
+      sameMain: c.career_tracks[0] === club.career_tracks[0] ? 1 : 0,
+    }))
+    .filter((x) => x.shared > 0)
+    .sort((a, b) => b.shared - a.shared || b.sameMain - a.sameMain || a.c.name.localeCompare(b.c.name))
+    .slice(0, limit)
+    .map((x) => x.c);
+}
